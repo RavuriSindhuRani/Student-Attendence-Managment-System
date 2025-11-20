@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>StudentRegistration Form</title>
+    <style>
+        #tbname{
+            background-color: pink;
+            color:blue;
+            padding: 30px;
+        }
+        #tbemail{
+            background-color:brown;
+            color:blue;
+            padding: 30px;
+        }
+        #tbpwd{
+            background-color:yellowgreen;
+            color:blue;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body bgcolor="skyblue">
+    <form>
+        <div align="center">
+        <h1>STUDENT REGISTRATION FORM</h1>
+        <label for="tbname">Name:</label>
+        <input type="text"placeholder="enter your name"id="tbname"><br><br>
+        <label for="tbemail">E-mailid:</label><input tpye="key"placeholder="enter valid email address"id="tbemail"><br><br>
+        Password:<input type="password"placeholder="enter your password"id="tbpwd"><br><br>
+        <label for ="tbphno">Ph-no:</label>
+        <input type="number"id="tbphno"min="1"max="10"/><br><br>
+        <label for="tbdate">DateOfBirth:</label>
+        <input type="date"id="tbdate"><br><br>
+
+        Gender:<input type="radio" name="gender"id="tbmale">male 
+               <input type="radio" name="gender"id="tbfemale">female
+               <input type="radio" name="gender"id="tbother">other<br><br>
+        Course:<input type="checkbox" name="course"id="tbjava">java
+               <input type="checkbox" name="course"id="tbpythn">python
+               <input type="checkbox" name="course"id="tb.net">.net
+               <br><br>
+        Address:<textarea></textarea><br><br>
+        State:<select>
+            <option>select state</option>
+            <option>andhraparadesh</option>
+             <option>tamilnadu</option> 
+              <option>karnataka</option>
+              <option>telengana</option>
+            </select><br><br>
+        upload resume:<input type="file"><br><br>
+        submit here:<input type="submit">
+        </div>
+
+    </form>
+    <a href="introduction.html">jump to another html page</a><br><br>
+    <input type="color">
+</body>
+</html>

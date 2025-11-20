@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<htnl>
+    <head>
+        <title>Calculator</title>
+    </head>
+    <script type="text/javascript">
+        function add(){
+           var x = parseInt(document.getElementById("num1").value);
+           var y = parseInt(document.getElementById("num2").value);
+           var sum = x+y;
+           alert(sum);
+        }
+        function sub(){
+           var x = parseInt(document.getElementById("num11").value);
+           var y = parseInt(document.getElementById("num22").value);
+           var sub = x-y;
+           alert(sub);
+        }
+        function mul(){
+           var x = parseInt(document.getElementById("num13").value);
+           var y = parseInt(document.getElementById("num23").value);
+           var mul = x*y;
+           alert(mul);
+        }
+        function div(){
+           var x = parseInt(document.getElementById("num14").value);
+           var y = parseInt(document.getElementById("num24").value);
+           var div = x/y;
+           alert(div);
+        }
+
+    </script>
+    <body>
+        <input type="number"id="num1" placeholder="eneter a value"> +
+        <input type="number"id="num2" placeholder="enter b value"> =
+        <button onclick="add()">add</button>
+        <br>
+        <br>
+
+        <input type="number"id="num11" placeholder="eneter a value"> -
+        <input type="number"id="num22" placeholder="enter b value"> =
+        <button onclick="sub()">sub</button>
+        <br>
+        <br>
+        <input type="number"id="num13" placeholder="eneter a value"> *
+        <input type="number"id="num23" placeholder="enter b value"> =
+        <button onclick="mul()">mul</button>
+        <br>
+        <br>
+        <input type="number"id="num14" placeholder="eneter a value"> /
+        <input type="number"id="num24" placeholder="enter b value"> =
+        <button onclick="div()">div</button>
+
+
+
+
+    </body>
+</htnl>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prime Number Checker</title>
+</head>
+<body>
+  <h3>Prime Number Checker</h3>
+
+  <input type="number" id="numInput" placeholder="Enter a number">
+  <button onclick="checkPrime()">Check</button>
+
+  <p id="result"></p>
+
+  <script>
+    function checkPrime() {
+      let num = parseInt(document.getElementById("numInput").value);
+      let result = document.getElementById("result");
+
+      if (isNaN(num)) {
+        result.textContent = "Please enter a number!";
+        return;
+      }
+
+      let isPrime = true;
+
+      if (num <= 1) {
+        isPrime = false;
+      } else {
+        for (let i = 2; i <= Math.sqrt(num); i++) {
+          if (num % i === 0) {
+            isPrime = false;
+            break;
+          }
+        }
+      }
+
+      if (isPrime) {
+        result.textContent = num + " is a prime number";
+      } else {
+        result.textContent = num + " is not a prime number";
+      }
+    }
+  </script>
+</body>
+</html>
